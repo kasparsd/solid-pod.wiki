@@ -1,0 +1,3 @@
+Notes on the implementation:
+
+- Most configuration suggestions for Nginx and Apache suggest blocking all requests for files starting with a dot as they are typically Apache config files `.htaccess`, Git repositories, etc. This prevents access to `.well-known/openid-configuration` without making changes to the server configuration. See the [OpenID Connect Discover specification](https://openid.net/specs/openid-connect-discovery-1_0.html#rfc.section.4).
